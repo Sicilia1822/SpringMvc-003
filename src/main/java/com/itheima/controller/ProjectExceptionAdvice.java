@@ -1,7 +1,7 @@
-package com.itheima.exception;
+package com.itheima.controller;
 
-import com.itheima.domain.Code;
-import com.itheima.domain.Result;
+import com.itheima.exception.BusinessException;
+import com.itheima.exception.SystemException;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
 //@RestControllerAdvice用于标识当前类为REST风格对应的异常处理器

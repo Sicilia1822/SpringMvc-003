@@ -2,7 +2,7 @@ package com.itheima.service.impl;
 
 import com.itheima.dao.BookDao;
 import com.itheima.domain.Book;
-import com.itheima.domain.Code;
+import com.itheima.controller.Code;
 import com.itheima.exception.BusinessException;
 import com.itheima.exception.SystemException;
 import com.itheima.service.BookService;

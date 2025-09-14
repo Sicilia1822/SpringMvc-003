@@ -1,4 +1,4 @@
-package com.itheima.domain;
+package com.itheima.controller;
 
 public class Result {
     //描述统一格式中的数据

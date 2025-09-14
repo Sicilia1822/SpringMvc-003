@@ -1,4 +1,4 @@
-package com.itheima.domain;
+package com.itheima.controller;
 //状态码
 public class Code {
     public static final Integer SAVE_OK = 20011;
