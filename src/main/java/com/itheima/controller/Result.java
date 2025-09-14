@@ -1,3 +1,4 @@
+/*
 package com.itheima.controller;
 
 public class Result {
@@ -47,3 +48,4 @@ public class Result {
         this.msg = msg;
     }
 }
+*/

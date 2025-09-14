@@ -1,3 +1,4 @@
+/*
 package com.itheima.dao;
 
 import com.itheima.domain.Book;
@@ -25,3 +26,4 @@ public interface BookDao {
     @Select("select * from tbl_book")
     public List<Book> getAll();
 }
+*/

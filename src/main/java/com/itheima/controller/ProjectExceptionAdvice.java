@@ -1,3 +1,4 @@
+/*
 package com.itheima.controller;
 
 import com.itheima.exception.BusinessException;
@@ -29,4 +30,4 @@ public class ProjectExceptionAdvice {
         //发送邮件给开发人员,ex对象发送给开发人员
         return new Result(Code.SYSTEM_UNKNOW_ERR,null,"系统繁忙，请稍后再试！");
     }
-}
+}*/

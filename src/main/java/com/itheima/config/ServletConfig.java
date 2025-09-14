@@ -1,3 +1,4 @@
+/*
 package com.itheima.config;
 
 import org.springframework.web.filter.CharacterEncodingFilter;
@@ -29,3 +30,4 @@ public class ServletConfig extends AbstractAnnotationConfigDispatcherServletInit
         return new Filter[]{filter};
     }
 }
+*/

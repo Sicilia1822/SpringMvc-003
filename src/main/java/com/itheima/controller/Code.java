@@ -1,3 +1,4 @@
+/*
 package com.itheima.controller;
 //状态码
 public class Code {
@@ -16,3 +17,4 @@ public class Code {
 
     public static final Integer BUSINESS_ERR = 60002;
 }
+*/

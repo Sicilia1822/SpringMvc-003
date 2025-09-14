@@ -1,12 +1,13 @@
 package com.itheima.domain;
 
 public class Book {
-    private Integer id;
-    private String type;
+    //private Integer id;
+    //private String type;
     private String name;
-    private String description;
+    private double price;
+    //private String description;
 
-    public Integer getId() {
+    /*public Integer getId() {
         return id;
     }
 
@@ -20,7 +21,7 @@ public class Book {
 
     public void setType(String type) {
         this.type = type;
-    }
+    }*/
 
     public String getName() {
         return name;
@@ -30,21 +31,28 @@ public class Book {
         this.name = name;
     }
 
-    public String getDescription() {
+    public double getPrice() {
+        return price;
+    }
+
+    public void setPrice(double price) {
+        this.price = price;
+    }
+
+   /* public String getDescription() {
         return description;
     }
 
     public void setDescription(String description) {
         this.description = description;
     }
+*/
 
     @Override
     public String toString() {
         return "Book{" +
-                "id=" + id +
-                ", type='" + type + '\'' +
-                ", name='" + name + '\'' +
-                ", description='" + description + '\'' +
+                "name='" + name + '\'' +
+                ", price=" + price +
                 '}';
     }
 }

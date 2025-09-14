@@ -1,3 +1,4 @@
+/*
 package com.itheima.config;
 
 import org.mybatis.spring.SqlSessionFactoryBean;
@@ -21,3 +22,4 @@ public class MyBatisConfig {
         return msc;
     }
 }
+*/

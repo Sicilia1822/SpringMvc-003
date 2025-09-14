@@ -1,3 +1,4 @@
+/*
 package com.itheima.config;
 
 import org.springframework.context.annotation.ComponentScan;
@@ -13,3 +14,4 @@ import org.springframework.transaction.annotation.EnableTransactionManagement;
 @EnableTransactionManagement
 public class SpringConfig {
 }
+*/

@@ -1,3 +1,4 @@
+/*
 package com.itheima.exception;
 
 //* 让自定义异常类继承`RuntimeException`的好处是，后期在抛出这两个异常的时候，就不用在try...catch...或throws了
@@ -25,3 +26,4 @@ public class BusinessException extends RuntimeException{
         this.code = code;
     }
 }
+*/
