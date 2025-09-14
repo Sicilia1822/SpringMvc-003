@@ -3,6 +3,7 @@ D:\BaiduNetdiskDownload\SSM框架教程\springmvc_002\springmvc_08_ssm\src\main\
 D:\BaiduNetdiskDownload\SSM框架教程\springmvc_002\springmvc_08_ssm\src\main\java\com\itheima\controller\BookController.java
 D:\BaiduNetdiskDownload\SSM框架教程\springmvc_002\springmvc_08_ssm\src\main\java\com\itheima\service\impl\BookServiceImpl.java
 D:\BaiduNetdiskDownload\SSM框架教程\springmvc_002\springmvc_08_ssm\src\main\java\com\itheima\exception\SystemException.java
+D:\BaiduNetdiskDownload\SSM框架教程\springmvc_002\springmvc_08_ssm\src\main\java\com\itheima\config\SpringMvcSupport.java
 D:\BaiduNetdiskDownload\SSM框架教程\springmvc_002\springmvc_08_ssm\src\main\java\com\itheima\controller\ProjectExceptionAdvice.java
 D:\BaiduNetdiskDownload\SSM框架教程\springmvc_002\springmvc_08_ssm\src\main\java\com\itheima\config\SpringConfig.java
 D:\BaiduNetdiskDownload\SSM框架教程\springmvc_002\springmvc_08_ssm\src\main\java\com\itheima\controller\Result.java
